@@ -1,6 +1,7 @@
 package com.example;
 
 
+import com.example.block.ModBlocks;
 import com.example.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 
@@ -20,7 +21,7 @@ public class TemplateMod implements ModInitializer {
 		// This code runs as soon as Minecraft is in a mod-load-ready state.
 		// However, some things (like resources) may still be uninitialized.
 		// Proceed with mild caution.
-
+		ModBlocks.registerModBlocks();
 		ModItems.registerModItems();
 	}
 }
